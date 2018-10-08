@@ -1,3 +1,4 @@
 Mais informações:
 * [Documento de Visão](https://docs.google.com/document/d/1tA-HHX-K7nUatQpIv89lgO-48OE3_p4yfeMvtCQRLPY/edit?usp=sharing)<br/>
 * [Backlog](https://docs.google.com/document/d/1a6c24wf9k-gJyz0YeKzFn1ONEgYIW0E00ELdhtVlbKo/edit?usp=sharing)<br/>
+* [Praticando OBI](https://praticandoobi.herokuapp.com/)
