@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/anaveroneze/praticandoOBI/master/wiki-images/PraticandoOBI.png"/>
+</p>
+
 # O que é o Praticando OBI?
 
 O Praticando OBI é uma Plataforma Web para a criação de provas personalizadas com questões da Olimpíada Brasileira de Informática (OBI) na Modalidade Iniciação. Essas provas podem ser utilizadas pelo público interessado na OBI para fins de estudo ou treinamentos de participantes, por exemplo.
