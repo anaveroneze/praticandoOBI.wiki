@@ -24,7 +24,7 @@ Abra esta última prova criada e adicione questões a ela.
 Crie outra prova com pelo menos 5 questões e salve o documento PDF gerado.
 
 ### Tarefa 7:
-Abra cada uma das provas criadas e gera o documento pdf de cada uma.
+Abra cada uma das provas criadas e gere o documento pdf de cada uma.
 
 ---
 
