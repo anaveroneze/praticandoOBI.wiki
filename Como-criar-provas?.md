@@ -1,1 +1,5 @@
-oioi
+Para criar provas personalizadas basta realizar o cadastro na plataforma e iniciar uma Nova Prova, definindo à ela um Título, um Ano na qual será aplicada, uma Dificuldade relacionada ao nível de questões que irá se selecionar e demais Observações pertinentes. Todas esses dados poderão ser alterados a qualquer instante!
+
+
+
+A próxima etapa consiste em selecionar as questões desejadas disponíveis no nosso banco de provas passadas da OBI na Modalidade Iniciação. O usuário poderá selecionar qualquer quantidade de questões por problema, questões de diferentes problemas e problemas de diferentes provas. Por fim, pode-se imprimir a prova criada no formato PDF.
