@@ -5,6 +5,7 @@ O Praticando OBI é uma Plataforma Web para a criação de provas personalizadas
 Atualmente, a organização da OBI mantém um [site](https://olimpiada.ic.unicamp.br/passadas/) onde disponibiliza as provas já aplicadas na Modalidade Iniciação. Uma prova oficial desta modalidade mescla questões de dificuldades distintas e que utilizam conceitos lógicos distintos, dificultando a preparação de materiais personalizados para estudo. Assim, o Praticando OBI se apresenta como uma ferramenta para facilitar a seleção automatizada de problemas específicos e distintos para compor uma prova.
 
 ---
-
-* [O que é a OBI?](https://github.com/anaveroneze/praticandoOBI/wiki/O-que-%C3%A9-a-OBI%3F)
-* [Como criar provas?](https://github.com/anaveroneze/praticandoOBI/wiki/Como-criar-provas%3F)
+ 
+##### Índice
+1. [O que é a OBI?](https://github.com/anaveroneze/praticandoOBI/wiki/O-que-%C3%A9-a-OBI%3F)
+2. [Como criar provas?](https://github.com/anaveroneze/praticandoOBI/wiki/Como-criar-provas%3F)
