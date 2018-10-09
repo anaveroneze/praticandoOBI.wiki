@@ -9,3 +9,4 @@ Atualmente, a organização da OBI mantém um [site](https://olimpiada.ic.unicam
 ##### Índice
 1. [O que é a OBI?](https://github.com/anaveroneze/praticandoOBI/wiki/O-que-%C3%A9-a-OBI%3F)
 2. [Como criar provas?](https://github.com/anaveroneze/praticandoOBI/wiki/Como-criar-provas%3F)
+3. [Plano de Teste](https://github.com/anaveroneze/praticandoOBI/wiki/Plano-de-Teste)
