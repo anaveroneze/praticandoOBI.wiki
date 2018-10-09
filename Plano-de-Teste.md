@@ -31,5 +31,5 @@ Abra cada uma das provas criadas e gera o documento pdf de cada uma.
 ### Após as tarefas...
 Por gentileza, responda a um questionário, a fim de coletarmos informações sobre suas experiências na plataforma:
 
-<p align="center"><a href="https://docs.google.com/forms/d/e/1FAIpQLSd0qs_FU-CYUYblEv6_zfxhOXBGLbNPktzmOjaRLtVvQiZsyg/viewform?usp=sf_link"><b>Questionário - Praticando OBI</b></a></p> 
+<p align="center"><a href="https://goo.gl/forms/J1a170ORnUAKhmN93"><b>Questionário - Praticando OBI</b></a></p> 
 
