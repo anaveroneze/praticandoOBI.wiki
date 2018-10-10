@@ -14,7 +14,7 @@ Verifique quantos **problemas** existem na prova de 2005 **fase 2** - **nível 2
 ### Tarefa 4:
 Crie uma prova com pelo menos 5 **questões** e faça _download_ dela.
 
-### Tarefa 6:
+### Tarefa 5:
 Mude o nome da prova criada anteriormente e adicione mais 2 **questões** à ela. Faça _download_ desta prova também!
 
 ---
