@@ -2,29 +2,20 @@ Você pode acessar a plataforma clicando aqui: [https://praticandoobi.herokuapp.
 
 Para teste sobre o **Praticando OBI** tente realizar as seguintes tarefas:
 
-### Tarefa 1: 
-Cadastre-se na plataforma.
+### Tarefa 1:
+Qual é a **primeira** **questão** da prova de **2006** **nível 1** e **fase 1** da OBI - Modalidade Iniciação?
 
 ### Tarefa 2:
-Deslogue da plataforma e faça login novamente.
+Verifique se existe algum **problema** com o nome "Excursão".
 
 ### Tarefa 3:
-Busque por provas passadas da OBI.
+Verifique quantos **problemas** existem na prova de 2005 **fase 2** - **nível 2**.
 
 ### Tarefa 4:
-Busque por provas e/ou por problemas específicos da OBI.
-
-### Tarefa 5:
-Crie uma prova e não adicione questões a ela.
-
-### Tarefa 6
-Abra esta última prova criada e adicione questões a ela.
+Crie uma prova com pelo menos 5 **questões** e faça _download_ dela.
 
 ### Tarefa 6:
-Crie outra prova com pelo menos 5 questões e salve o documento PDF gerado.
-
-### Tarefa 7:
-Abra cada uma das provas criadas e gere o documento pdf de cada uma.
+Mude o nome da prova criada anteriormente e adicione mais 2 **questões** à ela. Faça _download_ desta prova também!
 
 ---
 
