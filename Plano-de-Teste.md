@@ -1,6 +1,11 @@
 Você pode acessar a plataforma clicando aqui: [https://praticandoobi.herokuapp.com](https://praticandoobi.herokuapp.com)
 
-Para teste sobre o **Praticando OBI** tente realizar as seguintes tarefas:
+Para teste sobre o **Praticando OBI** tente realizar as tarefas a seguir.\
+Você pode utilizar uma dessas contas de usuário para login quando necessário:
+- usuário: usuario1\
+  senha: senhauser1
+- usuário: usuario2\
+  senha: senhauser2
 
 ### Tarefa 1:
 Qual é a **primeira** **questão** da prova de **2006** **fase 1** e **nível 2** da OBI - Modalidade Iniciação?
