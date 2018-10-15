@@ -9,7 +9,7 @@ Qual é a **primeira** **questão** da prova de **2006** **fase 1** e **nível 2
 Verifique se existe algum **problema** com o nome "Excursão".
 
 ### Tarefa 3:
-Verifique quantos **problemas** existem na prova de 2005 **fase 2** - **nível 2**.
+Verifique quantos **problemas** existem na prova de 2005 **nível 2**.
 
 ### Tarefa 4:
 Crie uma prova com pelo menos 5 **questões** e faça _download_ dela.
