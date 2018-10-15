@@ -3,7 +3,7 @@ Você pode acessar a plataforma clicando aqui: [https://praticandoobi.herokuapp.
 Para teste sobre o **Praticando OBI** tente realizar as seguintes tarefas:
 
 ### Tarefa 1:
-Qual é a **primeira** **questão** da prova de **2006** **nível 1** e **fase 1** da OBI - Modalidade Iniciação?
+Qual é a **primeira** **questão** da prova de **2006** **fase 1** e **nível 2** da OBI - Modalidade Iniciação?
 
 ### Tarefa 2:
 Verifique se existe algum **problema** com o nome "Excursão".
